@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Advanced Input Fields</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f4f4f4;
+            margin: 20px;
+        }
+        form {
+            background: #fff;
+            padding: 20px;
+            border-radius: 8px;
+            box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+            max-width: 600px;
+            margin: auto;
+        }
+        fieldset {
+            border: 1px solid #ddd;
+            padding: 20px;
+            border-radius: 5px;
+            margin-bottom: 20px;
+        }
+        legend {
+            font-size: 1.2em;
+            font-weight: bold;
+            color: #333;
+        }
+        label {
+            display: block;
+            margin-bottom: 8px;
+            font-weight: bold;
+        }
+        input[type="text"],
+        input[type="password"],
+        input[type="email"],
+        input[type="number"],
+        input[type="tel"],
+        input[type="search"],
+        input[type="date"],
+        input[type="time"],
+        input[type="color"],
+        input[type="file"] {
+            width: 100%;
+            padding: 8px;
+            box-sizing: border-box;
+            border: 1px solid #ccc;
+            border-radius: 4px;
+            margin-bottom: 15px;
+        }
+        input[type="range"] {
+            width: 100%;
+        }
+        .radio-group, .checkbox-group {
+            margin-bottom: 15px;
+        }
+        .radio-group label, .checkbox-group label {
+            font-weight: normal;
+            display: inline-block;
+            margin-right: 15px;
+        }
+        input[type="submit"] {
+            background-color: #007BFF;
+            color: white;
+            padding: 10px 20px;
+            border: none;
+            border-radius: 4px;
+            cursor: pointer;
+            font-size: 1em;
+        }
+        input[type="submit"]:hover {
+            background-color: #0056b3;
+        }
+    </style>
+</head>
+<body>
+
+    <form action="#" method="post">
+        <fieldset>
+            <legend>User Credentials</legend>
+            <label for="name">Name:</label>
+            <input type="text" id="name" name="name" placeholder="Enter your name">
+
+            <label for="email">Email:</label>
+            <input type="email" id="email" name="email" placeholder="Enter your email">
+
+            <label for="password">Password:</label>
+            <input type="password" id="password" name="password" placeholder="Enter your password">
+        </fieldset>
+
+        <fieldset>
+            <legend>Contact Information</legend>
+            <label for="phone">Telephone:</label>
+            <input type="tel" id="phone" name="phone" placeholder="Enter your mobile number">
+
+            <label for="number">Number:</label>
+            <input type="number" id="number" name="number" placeholder="Enter your number">
+        </fieldset>
+
+        <fieldset>
+            <legend>Other Inputs</legend>
+            <label for="search">Search:</label>
+            <input type="search" id="search" name="search" placeholder="Search here">
+
+            <label for="birthdate">Birth Date:</label>
+            <input type="date" id="birthdate" name="birthdate">
+
+            <label for="appointment-time">Appointment Time:</label>
+            <input type="time" id="appointment-time" name="appointment-time">
+
+            <label for="favcolor">Favorite Color:</label>
+            <input type="color" id="favcolor" name="favcolor" value="#ff0000">
+
+            <label for="satisfaction">Satisfaction Level:</label>
+            <input type="range" id="satisfaction" name="satisfaction" min="0" max="100">
+
+            <label for="profile-pic">Upload Profile Picture:</label>
+            <input type="file" id="profile-pic" name="profile-pic">
+        </fieldset>
+
+        <fieldset>
+            <legend>Choices</legend>
+            <div class="radio-group">
+                <p>Select an option:</p>
+                <input type="radio" id="option1" name="options" value="option1">
+                <label for="option1">Option 1</label>
+                <input type="radio" id="option2" name="options" value="option2">
+                <label for="option2">Option 2</label>
+            </div>
+
+            <div class="checkbox-group">
+                <p>Select multiple items:</p>
+                <input type="checkbox" id="item1" name="items" value="item1">
+                <label for="item1">Item 1</label>
+                <input type="checkbox" id="item2" name="items" value="item2">
+                <label for="item2">Item 2</label>
+            </div>
+        </fieldset>
+
+        <input type="submit" value="Submit Form">
+    </form>
+
+</body>
+</html>

@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html>
+<head>
+<style>
+div {
+  border: 2px solid black;
+  padding: 10px;
+  margin: 10px;
+}
+
+.static {
+  position: static;
+}
+
+.relative {
+  position: relative;
+  top: 20px;
+  left: 30px;
+  background-color: lightgreen;
+}
+
+.absolute {
+  position: absolute;
+  top: 50px;
+  left: 100px;
+  background-color: lightblue;
+}
+
+.fixed {
+  position: fixed;
+  top: 0;
+  right: 0;
+  background-color: pink;
+}
+
+.sticky {
+  position: sticky;
+  top: 0;
+  background-color: yellow;
+}
+</style>
+</head>
+<body>
+
+<h2>CSS Position Example</h2>
+
+<div class="static">Static (Default)</div>
+<div class="relative">Relative (20px niche aur 30px right gaya)</div>
+<div class="absolute">Absolute (parent ke hisab se fixed)</div>
+<div class="fixed">Fixed (scroll hone par bhi yahi rahega)</div>
+<div class="sticky">Sticky (scroll karne par top pe chipkega)</div>
+
+<p style="height:1000px;">Scroll karke dekho sticky aur fixed ka effect.</p>
+
+</body>
+</html>
